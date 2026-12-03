@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbleverse_real_random_starter",
+  "version": "${version}",
+  "name": "Real Random Starter Tab",
+  "description": "스타팅 선택 화면에 '진짜진짜 랜덤' 탭을 추가합니다. 전체 포켓몬 중 유저마다 3마리가 한 번 뽑히고 고정됩니다.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      { "adapter": "kotlin", "value": "kr.cobbleverse.realrandom.RealRandomStarter" }
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*",
+    "cobblemon": ">=1.8.0"
+  }
+}
